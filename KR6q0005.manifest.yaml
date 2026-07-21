@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0005_000.yaml, hash: 'sha256:ed41af7d770e328fbd7466e8122e0ec7e115b9e5d3f0ccff486419552e7c8343'}
+  - {seq: 0, filename: KR6q0005_000.yaml, hash: 'sha256:61131d9d315fed5f7192f04c7a9d6b45490d9d40ff83e43ee846541b8eef1f81'}
   - {seq: 1, filename: KR6q0005_001.yaml, hash: 'sha256:a3f96a61343cb85c51bd6a0995878f011b18809e064220820fc3cddcfe0ccd29'}
   - {seq: 2, filename: KR6q0005_002.yaml, hash: 'sha256:93e96f0452cd986c8f2d5b9ea7a52235dde2218b7cbc17fafe3a464ca8804284'}
   - {seq: 3, filename: KR6q0005_003.yaml, hash: 'sha256:fd154d3c22fdc1ce8cc54473fa823cb7d981b40b3c08fe94bb60f21c3f7d5357'}
   - {seq: 4, filename: KR6q0005_004.yaml, hash: 'sha256:e2bfa4f710f1cee8ae595c22ed176bc76c14e0ca919b010bc2f01bba47a45f4c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0005_000.markers.yaml, hash: 'sha256:3a88c5e9ae2408859dc2cc09f08a56e778ff9068b04c0d243ce596d8db1ea4a0'}
+  - {seq: 0, role: markers, filename: assets/KR6q0005_000.markers.yaml, hash: 'sha256:32d9b5598513e532e3917a0f87cc22cd7a74e4ed2818b73da71597da9061f499'}
   - {seq: 1, role: markers, filename: assets/KR6q0005_001.markers.yaml, hash: 'sha256:5cb1fee2873171130ede4c609b7cf8a9d51c900e9d70fa1a4f64c37dd255cf9d'}
   - {seq: 2, role: markers, filename: assets/KR6q0005_002.markers.yaml, hash: 'sha256:f4d470c96aeef364e0b46a4004899442bdb2a0508e66394ddbf853b2301c1783'}
   - {seq: 3, role: markers, filename: assets/KR6q0005_003.markers.yaml, hash: 'sha256:590ec08ef223371e073c7d74b70db80be842bfe14d244bb45425b4fb35012ba0'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0005_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 希叟和尚正宗贊目錄
@@ -883,7 +883,7 @@ table_of_contents:
   label: 永明智覺禪師
   type: mulu
   level: 1
-hash: sha256:8f1a448382be313bc1fed1fa6027fc945f5069f313627db7c68d98cbd56c9a32
+hash: sha256:c86daf47360bacca64844531618e583a7cc9c6df57f5b41a5c467c9bdfad34e8
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

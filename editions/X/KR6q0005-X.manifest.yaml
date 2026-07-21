@@ -19,13 +19,13 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0005_000-X.yaml, hash: 'sha256:c6ea23ec9037c68e02a9a018429f6513162f098a541546c7f2a6260922652898'}
+  - {seq: 0, filename: KR6q0005_000-X.yaml, hash: 'sha256:f7b141c5c217240e5ab0327eaf33fd8e5a8355ba85ad78a5debe7fcacd57356e'}
   - {seq: 1, filename: KR6q0005_001-X.yaml, hash: 'sha256:a1d31b31b2b708b24b95be93acb88cb0f9bf343025789ac91dc53b6671a2cdb7'}
   - {seq: 2, filename: KR6q0005_002-X.yaml, hash: 'sha256:3ac14cc84c6c24dc46dd91d4350a341dd0fbee9118d998c57680bca3f162f06b'}
   - {seq: 3, filename: KR6q0005_003-X.yaml, hash: 'sha256:476380d61a0fe9df2c343ef401c39d6117a9af025c27047a22de701c0fd55e78'}
   - {seq: 4, filename: KR6q0005_004-X.yaml, hash: 'sha256:a979352f94f588ea3ebc959f7130caa768606d568c31d01fdb6735338d319c41'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0005_000-X.markers.yaml, hash: 'sha256:2cdea87331c5bb0889a6ddea077d7d4765095759ec547c48d4cdab74c4d26c39'}
+  - {seq: 0, role: markers, filename: assets/KR6q0005_000-X.markers.yaml, hash: 'sha256:5dd19f46484fd1729f0cb537fbeccccb5938f484c73aea70b94d1cefdb7d46b2'}
   - {seq: 1, role: markers, filename: assets/KR6q0005_001-X.markers.yaml, hash: 'sha256:eb2afdc1c0fd8544b06129789f33e15484ab97259ce923a965ed02b8a41a8b69'}
   - {seq: 2, role: markers, filename: assets/KR6q0005_002-X.markers.yaml, hash: 'sha256:1cb2cfb9a06071165d2e9481f192d27129f5e43eb179b2b9d7ca74c36fc5acc8'}
   - {seq: 3, role: markers, filename: assets/KR6q0005_003-X.markers.yaml, hash: 'sha256:25703b5bcb2693d1ae3b90165da0d10afb4152349759f37a88a1d202ab90140d'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0005_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 希叟和尚正宗贊目錄
@@ -881,4 +881,4 @@ table_of_contents:
   label: 永明智覺禪師
   type: mulu
   level: 1
-hash: sha256:9333098c3102b8f78df3cfb2eb243db647ba2787facdc292a90ea99e320e2c75
+hash: sha256:4d29f23aad8fcdf81a89a72b982cee7641a722505f1a9ce0fbf2359d84832ab0
